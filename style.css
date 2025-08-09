@@ -1,0 +1,49 @@
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: "Lato", sans-serif;
+  color: #14ff14;
+  background-image: url("https://devonblog.com/wp-content/uploads/2022/10/unnamed-e1666651937977.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hack-div {
+  padding: 20px;
+  height: auto;
+  width: 400px;
+  background-color: rgba(0, 0, 0, 0.6); 
+  border-radius: 10px;
+}
+.form-check{
+  display: flex;
+  flex-direction: row;
+  margin: 5px 0;
+}
+.form-check-input {
+  accent-color: #14ff14 !important;
+  background-color: black !important; 
+  opacity: 0.8;
+  margin:5px 10px;
+  
+}
+
+.form-check-input:checked{
+  background-color: black;
+  accent-color: #14ff14 !important;
+  border-color: #14ff14 !important;   
+
+}
+
+button{
+  color: #14ff14 !important;
+}
